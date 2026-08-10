@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#070814">
+<title>Para Naycita — 16 meses ❤️</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="stars"></div><div id="hearts"></div><div id="sparkles"></div>
+
+<!-- INTRO -->
+<section id="cinematicIntro" class="screen">
+  <div class="intro-orb"></div>
+  <div class="intro-slide active">
+    <span>09 · 08 · 2026</span>
+    <h1>Para Nay ❤️</h1>
+    <p>De Edward</p>
+  </div>
+  <div class="intro-slide">
+    <span>Una historia inesperada</span>
+    <h2>Hay personas que llegan a nuestra vida<br>tocando la puerta.</h2>
+  </div>
+  <div class="intro-slide">
+    <span>11 de marzo de 2025</span>
+    <h1>Tú...</h1>
+    <h2>llegaste con una notificación.</h2>
+    <div class="intro-emoji">📩❤️</div>
+  </div>
+  <div class="intro-progress"><i></i></div>
+  <button id="skipIntro" class="ghost-btn" type="button">Saltar intro</button>
+</section>
+
+<!-- PORTADA -->
+<section id="welcome" class="screen hidden-before">
+  <div class="glass hero-card">
+    <div class="eyebrow">PARA LA NIÑA MÁS BONITA DEL MUNDO</div>
+    <h1>Nayeli Nikol <span>❤️</span></h1>
+    <p>Hoy no quiero regalarte solamente palabras.</p>
+    <p>Quiero regalarte un pequeño lugar donde podamos guardar un pedacito de nuestra historia.</p>
+    <div class="date-pill">16 meses · 09 de agosto de 2026</div>
+    <button id="startButton" class="main-btn" type="button">❤️ Quiero comenzar este viaje</button>
+    <small>Si puedes, ponte audífonos. La música comienza contigo.</small>
+  </div>
+</section>
+
+<!-- MÚSICA -->
+<audio id="music" loop preload="auto">
+  <source src="cancion.mp3" type="audio/mpeg">
+</audio>
+<button id="musicToggle" class="music-toggle" type="button" aria-label="Pausar música">♫</button>
+
+<main id="experience" class="hidden">
+
+  <!-- CONTADOR -->
+  <section class="section counter-section">
+    <div class="container center">
+      <span class="eyebrow">DESDE EL 09 · 04 · 2025</span>
+      <h2>Y mira todo lo que ha pasado desde aquel día...</h2>
+      <div id="counter" class="counter"></div>
+      <p class="soft">No quiero contar solamente el tiempo. Quiero contar todo lo que hemos vivido dentro de él.</p>
+    </div>
+  </section>
+
+  <!-- HISTORIA -->
+  <section class="section">
+    <div class="container">
+      <span class="eyebrow">CAPÍTULO I</span>
+      <h2>El día que comenzó todo</h2>
+      <div class="timeline">
+        <article class="story-card reveal">
+          <span>11 · 03 · 2025</span>
+          <h3>Un cumpleaños y una notificación.</h3>
+          <p>Facebook me avisó que era tu cumpleaños. No esperaba respuesta. Solo quería que supieras que hasta un extraño podía detenerse un momento para desearte un buen día.</p>
+        </article>
+        <article class="story-card reveal">
+          <span>09 · 04 · 2025</span>
+          <h3>Comenzó nuestro “nosotros”.</h3>
+          <p>Antes de conocernos en persona, ya había algo genuino entre nosotros. La distancia no pudo impedir que empezáramos a elegirnos.</p>
+        </article>
+        <article class="story-card reveal">
+          <span>09 · 05 · 2025</span>
+          <h3>La primera vez frente a la UNHEVAL.</h3>
+          <p>Después de tantas conversaciones, por fin pude mirarte de frente. Y sí, estaba nerviosísimo. Aunque creo que desde entonces siempre me pongo nervioso cuando voy a verte.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- INTERACCIÓN 1 -->
+  <section class="section interactive-section">
+    <div class="container center">
+      <span class="eyebrow">AHORA TE TOCA A TI</span>
+      <h2>Hay tres cosas que quiero que descubras.</h2>
+      <p class="soft">Toca una. No importa cuál elijas primero.</p>
+      <div class="choice-grid">
+        <button class="choice" data-secret="secret1">💌 <b>Una confesión</b><small>Algo que quizá no digo suficiente.</small></button>
+        <button class="choice" data-secret="secret2">🌙 <b>Un recuerdo</b><small>Uno de esos que se quedan.</small></button>
+        <button class="choice" data-secret="secret3">🌎 <b>Una promesa</b><small>Para lo que todavía falta vivir.</small></button>
+      </div>
+      <div id="secretBox" class="secret-box" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <!-- RECORRIDO -->
+  <section class="section">
+    <div class="container">
+      <span class="eyebrow">CAPÍTULO II</span>
+      <h2>Los kilómetros nunca fueron el problema</h2>
+      <p class="soft center-text">Huánuco → Cárpish → Tingo María → Castillo Grande. Si el destino eras tú, cualquier camino valía la pena.</p>
+      <div class="route">
+        <div class="route-stop reveal"><b>📍 Huánuco</b><span>Donde comenzaban mis viajes y mis nervios.</span></div>
+        <div class="route-line"></div>
+        <div class="route-stop reveal"><b>⛰️ Cárpish</b><span>Montañas entre nosotros, pero nunca suficientes para separarnos.</span></div>
+        <div class="route-line"></div>
+        <div class="route-stop reveal"><b>🌿 Tingo María</b><span>Cada vez más cerca de abrazarte.</span></div>
+        <div class="route-line"></div>
+        <div class="route-stop reveal"><b>🏡 Castillo Grande</b><span>El lugar donde mis nervios aumentaban porque estabas tú.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALERÍA 16 -->
+  <section class="section gallery-section">
+    <div class="container">
+      <span class="eyebrow">CAPÍTULO III</span>
+      <h2>17 recuerdos: de nuestra historia a nuestros 16 meses ❤️</h2>
+      <p class="soft center-text">Toca cada foto. Algunas tienen una pequeña historia escondida.</p>
+      <div id="galleryGrid" class="gallery-grid"></div>
+      <p id="photoHint" class="photo-hint">Coloca <b>foto00</b> hasta <b>foto16</b> dentro de <b>img</b>. Cada imagen corresponde a un capítulo de nuestra historia. Toca una foto para verla en grande.</p>
+    </div>
+  </section>
+
+  <!-- INTERACCIÓN 2 -->
+  <section class="section letter-section">
+    <div class="container center">
+      <span class="eyebrow">CAPÍTULO IV</span>
+      <h2>Abre esto cuando estés lista...</h2>
+      <button id="letterButton" class="main-btn secondary-btn" type="button">💌 Abrir mi carta</button>
+      <article id="letter" class="letter glass hidden-letter">
+        <h3>Para mi Naycita ❤️</h3>
+        <p>Nunca imaginé que un mensaje de cumpleaños pudiera convertirse en una de las historias más bonitas que he vivido.</p>
+        <p>Me encanta tu energía cuando estás feliz. Y cuando estás mal, me encanta poder acompañarte hasta que vuelvas a sonreír. Me encanta que no te intimide el qué dirán y que conmigo podamos hacer locuras que quizá a otros les daría vergüenza.</p>
+        <p>Siempre voy a recordar aquella piscina, tus locuras, mis nervios al ir a recogerte y esa sensación de que cada vez que te veía estabas más linda.</p>
+        <p>Y sí: <i>animal de monte</i>, aunque yo siga siendo tu <i>animal de quebrada</i>. Y nuestros “down” que solo nosotros entendemos.</p>
+        <p>Mi sueño contigo no termina en un aniversario. Quiero muchos viajes, momentos únicos y, algún día, construir una relación todavía más estable y una familia bonita.</p>
+        <p class="signature">Edward ❤️</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- INTERACCIÓN 3 -->
+  <section class="section promise-section">
+    <div class="container center">
+      <span class="eyebrow">UN PEQUEÑO JUEGO</span>
+      <h2>Elige una pregunta para nosotros.</h2>
+      <div class="question-box glass">
+        <p id="question">¿Cuál será nuestra próxima aventura?</p>
+        <button id="nextQuestion" class="small-btn" type="button">Otra pregunta ✨</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FINAL -->
+  <section id="ending" class="section final-section">
+    <div class="final-content">
+      <div class="final-number">16</div>
+      <p class="eyebrow">MESES CONTIGO</p>
+      <h2>Mi lugar favorito...</h2>
+      <h1>siempre será contigo.</h1>
+      <div class="big-heart">❤️</div>
+      <p class="final-message">Gracias por responder aquel mensaje el 12 de marzo de 2025. Gracias por convertir una coincidencia en una historia. Gracias por ser tú.</p>
+      <p class="final-message">Ojalá nos queden muchísimos caminos, viajes, risas, locuras y recuerdos que todavía no existen.</p>
+      <h3>Te amo.</h3>
+      <h4>Edward ❤️</h4>
+      <button id="replayButton" class="ghost-btn dark" type="button">↻ Volver a vivir la intro</button>
+    </div>
+  </section>
+</main>
+
+<!-- LIGHTBOX -->
+<div id="lightbox" class="lightbox" aria-hidden="true">
+  <button id="closeLightbox" type="button">×</button>
+  <img id="lightboxImg" alt="">
+  <div id="lightboxCaption"></div>
+</div>
+
+<footer>Hecho con muchísimo amor para Nayeli Nikol · 16 meses ❤️</footer>
+<script src="recuerdos.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
